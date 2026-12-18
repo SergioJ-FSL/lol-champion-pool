@@ -51,3 +51,8 @@ button.primario { background: var(--oro); border-color: var(--oro); color: var(-
 .campos .ancho { grid-column: 1 / -1; }
 .campos input, .campos select, .campos textarea { background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 8px; color: var(--ink); }
 .botones-form { display: flex; gap: 8px; margin-top: 14px; }
+
+/* Cuenta */
+.botones-form { flex-wrap: wrap; }
+.aviso { min-height: 1.4em; margin: 10px 0 0; font-size: 14px; color: var(--rojo); }
+.aviso.ok { color: var(--verde); }
